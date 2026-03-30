@@ -1,0 +1,59 @@
+# IDE 配置文件
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+
+# 编译输出文件
+target/
+classes/
+*.class
+*.jar
+*.war
+*.ear
+out/
+build/
+
+# Maven 相关
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/
+mvnw
+mvnw.cmd
+
+# 日志文件
+*.log
+logs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.lock
+
+# 本地配置文件
+application-local.yml
+application-dev.yml
+bootstrap-local.yml
+application-*.properties
+
+# Nacos 配置（如果不需要上传）
+nacos-config/
+
+# 备份文件
+*.bak
+*.orig
+*.tmp
+
+# 测试相关
+test-output/
+coverage-report/

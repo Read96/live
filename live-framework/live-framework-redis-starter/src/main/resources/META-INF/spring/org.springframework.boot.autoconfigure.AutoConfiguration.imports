@@ -1,0 +1,9 @@
+com.lining.live.framework.redis.starter.config.RedisConfig
+com.lining.live.framework.redis.starter.key.UserProviderCacheKeyBuilder
+com.lining.live.framework.redis.starter.key.MsgProviderCacheKeyBuilder
+com.lining.live.framework.redis.starter.key.AccountProviderCacheKeyBuilder
+com.lining.live.framework.redis.starter.key.ImProviderCacheKeyBuilder
+com.lining.live.framework.redis.starter.key.ImCoreServerProviderCacheKeyBuilder
+com.lining.live.framework.redis.starter.key.LivingProviderCacheKeyBuilder
+com.lining.live.framework.redis.starter.key.GiftProviderCacheKeyBuilder
+com.lining.live.framework.redis.starter.key.BankProviderCacheKeyBuilder

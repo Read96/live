@@ -1,0 +1,3 @@
+com.lining.live.framework.rocketmq.starter.properties.RocketMQConsumerProperties
+com.lining.live.framework.rocketmq.starter.properties.RocketMQProducerProperties
+com.lining.live.framework.rocketmq.starter.producer.RocketMQProducerConfig
